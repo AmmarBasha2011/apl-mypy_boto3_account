@@ -1,0 +1,20 @@
+{
+  "name": "mypy_boto3_account",
+  "package": "mypy-boto3-account",
+  "version": "1.0.0",
+  "title": "مكتبة mypy_boto3_account للغة APL",
+  "description": "مكتبة mypy_boto3_account للغة APL. كلمات عربية للغة APL تلف حزمة mypy_boto3_account.",
+  "entry": "mypy_boto3_account_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mypy-boto3-account"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mypy_boto3_account"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mypy_boto3_account"
+}
